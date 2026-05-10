@@ -1,0 +1,45 @@
+{
+  "id": "shards-status-tracker",
+  "title": "SHARDS Status Tracker",
+  "description": "Track persistent conditions on players — visible to GM and optionally to players.",
+  "authors": [
+    {
+      "name": "Shua",
+      "email": "dev.shuapi@gmail.com"
+    }
+  ],
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13"
+  },
+  "esmodules": [
+    "module.js"
+  ],
+  "styles": [
+    "styles/module.css"
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "languages/en.json"
+    },
+    {
+      "lang": "fr",
+      "name": "Français",
+      "path": "languages/fr.json"
+    }
+  ],
+  "relationships": {
+    "requires": [
+      {
+         "id": "shards-core", "reason": "Core UI framework" 
+      }
+    ]
+  },
+  "socket": true,
+  "url": "https://github.com/dev-shua/shards-status-tracker",
+  "manifest": "https://raw.githubusercontent.com/dev-shua/shards-status-tracker/main/public/module.json",
+  "download": "https://github.com/dev-shua/shards-status-tracker/releases/download/v1.0.0/shards-status-tracker-v1.0.0.zip"
+}
